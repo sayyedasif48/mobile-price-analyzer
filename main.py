@@ -1,7 +1,10 @@
 import pandas as pd
+import joblib
+import os
+from ml_model import train_model, predict_price
 
 DATA_FILE = "mobile_prices.csv"
-
+MODEL_FILE = "mobile_price_model.pkl"
 
 def load_data():
     try:
@@ -30,6 +33,7 @@ def find_by_budget(df):
         return
 
     result = df[df["Price_PKR"] <= budget].sort_values("Price_PKR")
+
     if result.empty:
         print("No phones found within this budget.")
     else:
@@ -39,7 +43,9 @@ def find_by_budget(df):
 
 def search_brand(df):
     brand = input("\nEnter a brand name: ").strip().lower()
+
     result = df[df["Brand"].str.lower() == brand]
+
     if result.empty:
         print("No phones found for that brand.")
     else:
@@ -48,15 +54,38 @@ def search_brand(df):
 
 def show_statistics(df):
     print("\n--- PRICE STATISTICS ---")
+
     print(f"Lowest price : PKR {df['Price_PKR'].min():,.0f}")
     print(f"Highest price: PKR {df['Price_PKR'].max():,.0f}")
     print(f"Average price: PKR {df['Price_PKR'].mean():,.0f}")
+
     cheapest = df.loc[df["Price_PKR"].idxmin()]
+
     print(f"Cheapest phone: {cheapest['Brand']} {cheapest['Model']}")
+
+
+def machine_learning_prediction(model):
+    predict_price(model)
 
 
 def main():
     phones = load_data()
+
+    if os.path.exists(MODEL_FILE):
+        try:
+            model = joblib.load(MODEL_FILE)
+            print("\nSaved machine-learning model loaded successfully!")
+        except Exception as error:
+            print(f"Model loading failed: {error}")
+            model = None
+    else:
+        print("\nTraining machine-learning model...")
+        try:
+            model = train_model()
+            print("Machine-learning model trained successfully!")
+        except Exception as error:
+            print(f"Model training failed: {error}")
+            model = None
 
     while True:
         print("\n====== MOBILE PRICE ANALYZER ======")
@@ -65,25 +94,38 @@ def main():
         print("3. Find phones within budget")
         print("4. Search phones by brand")
         print("5. Show price statistics")
+        print("6. Predict mobile price using Machine Learning")
         print("0. Exit")
 
         choice = input("\nChoose an option: ").strip()
 
         if choice == "1":
             show_all_phones(phones)
+
         elif choice == "2":
             analyze_brands(phones)
+
         elif choice == "3":
             find_by_budget(phones)
+
         elif choice == "4":
             search_brand(phones)
+
         elif choice == "5":
             show_statistics(phones)
+
+        elif choice == "6":
+            if model is not None:
+                machine_learning_prediction(model)
+            else:
+                print("Machine-learning model is unavailable.")
+
         elif choice == "0":
             print("Thank you for using Mobile Price Analyzer!")
             break
+
         else:
-            print("Invalid choice. Please select 0 to 5.")
+            print("Invalid choice. Please select 0 to 6.")
 
 
 if __name__ == "__main__":

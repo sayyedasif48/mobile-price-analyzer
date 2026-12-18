@@ -1,11 +1,22 @@
-Brand,Model,Price_PKR,RAM_GB,Storage_GB
-Samsung,Galaxy A15,44999,6,128
-Samsung,Galaxy A25,79999,8,256
-Apple,iPhone 11,109999,4,128
-Apple,iPhone 13,189999,4,128
-Xiaomi,Redmi 13C,27999,4,128
-Xiaomi,Redmi Note 13,54999,8,256
-Infinix,Hot 40,32999,8,256
-Infinix,Note 40,54999,8,256
-Tecno,Spark 20,29999,8,128
-Tecno,Camon 30,59999,8,256
+Brand,Model,Price_PKR,RAM_GB,Storage_GB,Source,Collection_Date
+Samsung,Galaxy A15,44999,6,128,,
+Samsung,Galaxy A25,79999,8,256,,
+Apple,iPhone 11,109999,4,128,,
+Apple,iPhone 13,189999,4,128,,
+Xiaomi,Redmi 13C,27999,4,128,,
+Xiaomi,Redmi Note 13,54999,8,256,,
+Infinix,Hot 40,32999,8,256,,
+Infinix,Note 40,54999,8,256,,
+Tecno,Spark 20,29999,8,128,,
+Tecno,Camon 30,59999,8,256,,
+Tecno,Spark 40,49999,6,128,,
+Samsung,Galaxy A15,59999,8,256,,
+Xiaomi,Redmi Note 15,69999,8,128,,
+Xiaomi,Redmi Note 15,74999,8,256,,
+Infinix,Smart 20,37999,4,64,MCB I-Plan,2026-12-18
+Infinix,Smart 20,44999,4,128,MCB I-Plan,2026-12-18
+Infinix,Note Edge 5G,104999,8,256,MCB I-Plan,2026-12-18
+Infinix,Note 60 5G,114999,8,256,MCB I-Plan,2026-12-18
+Infinix,Note 60 Pro 5G,130999,8,256,MCB I-Plan,2026-12-18
+Infinix,Hot 70,64999,6,128,MCB I-Plan,2026-12-18
+Infinix,Hot 70 Pro 5G,86999,8,256,MCB I-Plan,2026-12-18
