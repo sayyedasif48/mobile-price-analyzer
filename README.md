@@ -1,37 +1,90 @@
-# Mobile Price Analyzer
+# 📱 Mobile Price Analyzer
 
-A beginner-friendly command-line project built with **Python** and **Pandas**. It analyzes a sample mobile-phone price dataset in Pakistani rupees (PKR).
+A Python-based command-line application that analyzes mobile phone prices using **Python** and **Pandas**. The project uses a sample dataset of smartphone prices in Pakistani Rupees (PKR) to perform basic data analysis and price comparisons.
 
-## Features
-- Display all phones in the dataset
-- Calculate average prices by brand
-- Find phones within a chosen budget
-- Search phones by brand
-- Show minimum, maximum, and average prices
+## 🚀 Features
 
-## Requirements
-- Python 3.9 or newer
-- pandas
+- 📋 Display all mobile phones in the dataset.
+- 📊 Calculate average prices by brand.
+- 💰 Find mobile phones within a specified budget.
+- 🔍 Search mobile phones by brand.
+- 📈 Display minimum, maximum, and average prices.
+- 📁 Read and analyze data from a CSV file.
 
-## Setup and run
+## 🛠️ Technologies Used
 
-1. Extract the ZIP file.
-2. Open a terminal in the project folder.
-3. (Optional) Create and activate a virtual environment.
-4. Install dependencies:
+- Python 3.9+
+- Pandas
+- CSV Dataset
 
-   ```bash
-   pip install -r requirements.txt
-   ```
+## 📂 Project Structure
 
-5. Run the program:
+```text
+Mobile-Price-Analyzer/
+│
+├── main.py
+├── mobile_prices.csv
+├── requirements.txt
+├── README.md
+└── .gitignore
+```
 
-   ```bash
-   python main.py
-   ```
+## ⚙️ Installation
 
-## Dataset
-`mobile_prices.csv` contains sample prices in PKR for demonstration and learning. Prices are illustrative, not live market quotations. Update the CSV with verified prices before using it for purchase decisions.
+**1. Clone the repository**
 
-## GitHub
-Create a repository named `Mobile-Price-Analyzer`, then upload the project files.
+```bash
+git clone https://github.com/sayyedasif48/mobile-price-analyzer.git
+```
+
+**2. Open the project directory**
+
+```bash
+cd mobile-price-analyzer
+```
+
+**3. Create a virtual environment (Optional)**
+
+```bash
+python -m venv venv
+```
+
+**4. Activate the virtual environment**
+
+Windows:
+
+```bash
+venv\Scripts\activate
+```
+
+**5. Install dependencies**
+
+```bash
+pip install -r requirements.txt
+```
+
+**6. Run the application**
+
+```bash
+python main.py
+```
+
+## 📊 Dataset
+
+The project uses `mobile_prices.csv`, which contains sample smartphone brands and prices in Pakistani Rupees (PKR).
+
+The dataset is intended for demonstration and learning purposes. Prices are illustrative and do not represent live market quotations.
+
+## 🎯 Project Objective
+
+The main objective of this project is to practice Python programming, data analysis, CSV file handling, and using the Pandas library to analyze smartphone price information.
+
+## 👨‍💻 Developer
+
+**Sayyed Asif Ali**
+
+GitHub: [@sayyedasif48](https://github.com/sayyedasif48)
+
+---
+
+⭐ If you find this project useful, consider giving it a star!
